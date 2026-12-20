@@ -1,0 +1,139 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Validation Helpers
+    function isValidHttpUrl(url, maxLen) {
+      return url is string && url.size() >= 8 && url.size() <= maxLen && url.matches('^https?://.*');
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'photoURL', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && (!('photoURL' in data) || data.photoURL == '' || isValidHttpUrl(data.photoURL, 500))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidChatMessage(data, userId) {
+      return data.keys().hasAll(['ownerId', 'role', 'content', 'model', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'role', 'content', 'model', 'createdAt'])
+        && data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid
+        && data.role is string && data.role in ['user', 'assistant']
+        && data.content is string && data.content.size() >= 1 && data.content.size() <= 4000
+        && data.model is string && data.model.size() >= 1 && data.model.size() <= 80
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSavedImage(data, userId) {
+      return data.keys().hasAll(['ownerId', 'title', 'imageUrl', 'thumbnailUrl', 'sourceUrl', 'createdAt'])
+        && data.keys().hasOnly(['ownerId', 'title', 'imageUrl', 'thumbnailUrl', 'sourceUrl', 'license', 'createdAt'])
+        && data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 300
+        && isValidHttpUrl(data.imageUrl, 1000)
+        && isValidHttpUrl(data.thumbnailUrl, 1000)
+        && isValidHttpUrl(data.sourceUrl, 1000)
+        && (!('license' in data) || (data.license is string && data.license.size() <= 100))
+        && data.createdAt is timestamp;
+    }
+
+    // Private User Profile (PII isolated to owner)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isValidId(userId)
+        && isVerifiedUser()
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(userId)
+        && isVerifiedUser()
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'updatedAt']);
+
+      allow delete: if false;
+
+      // User Chat History Subcollection
+      match /chats/{chatId} {
+        allow get: if isValidId(userId) && isValidId(chatId)
+          && isOwner(userId) && existing().ownerId == request.auth.uid;
+        allow list: if isValidId(userId)
+          && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isValidId(userId) && isValidId(chatId)
+          && isVerifiedUser()
+          && isOwner(userId)
+          && isValidChatMessage(incoming(), userId)
+          && incoming().createdAt == request.time;
+
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(chatId)
+          && isVerifiedUser()
+          && isOwner(userId)
+          && existing().ownerId == request.auth.uid;
+      }
+
+      // User Saved Images Subcollection
+      match /savedImages/{imageId} {
+        allow get: if isValidId(userId) && isValidId(imageId)
+          && isOwner(userId) && existing().ownerId == request.auth.uid;
+        allow list: if isValidId(userId)
+          && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+
+        allow create: if isValidId(userId) && isValidId(imageId)
+          && isVerifiedUser()
+          && isOwner(userId)
+          && isValidSavedImage(incoming(), userId)
+          && incoming().createdAt == request.time;
+
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(imageId)
+          && isVerifiedUser()
+          && isOwner(userId)
+          && existing().ownerId == request.auth.uid;
+      }
+    }
+  }
+}

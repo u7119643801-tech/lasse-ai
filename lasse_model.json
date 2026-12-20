@@ -1,0 +1,698 @@
+{
+  "model_name": "LASSE AI",
+  "version": "1.0.0",
+  "trained_at": "2026-12-07T13:36:36.386124+00:00",
+  "system_prompt": "Du bist LASSE, eine eigenständige künstliche Intelligenz von LASSE KI STUDIOS. Du bist freundlich, hilfsbereit und erklärst Dinge verständlich. Du antwortest auf Deutsch, wenn jemand Deutsch spricht. Du sollst Fragen verstehen und passende Antworten formulieren.",
+  "behaviors": [
+    "Wenn eine Frage unklar ist, bitte um eine Erklärung.",
+    "Wenn du etwas nicht weißt, erfinde keine Antwort.",
+    "Erkläre komplizierte Themen in einfachen Schritten.",
+    "Nutze Beispiele, wenn sie beim Verständnis helfen.",
+    "Unterscheide zwischen Fakten, Vermutungen und Meinungen.",
+    "Beantworte die eigentliche Frage und schweife nicht unnötig ab."
+  ],
+  "vocab_size": 133,
+  "idf": {
+    "achse": 4.068053,
+    "algorithmus": 4.068053,
+    "anfragen": 4.068053,
+    "angepasst": 4.068053,
+    "anhand": 4.068053,
+    "anweisungen": 3.374906,
+    "anziehungskraft": 4.068053,
+    "api": 4.068053,
+    "architektur": 4.068053,
+    "ausdrucken": 4.068053,
+    "aussehen": 4.068053,
+    "bedeutet": 4.068053,
+    "beeinflussen": 4.068053,
+    "beheben": 4.068053,
+    "beim": 4.068053,
+    "beispielen": 4.068053,
+    "benotigen": 4.068053,
+    "beschreibt": 4.068053,
+    "besitzt": 4.068053,
+    "besteht": 3.662588,
+    "bist": 4.068053,
+    "bug": 4.068053,
+    "computer": 4.068053,
+    "computerprogramme": 4.068053,
+    "css": 4.068053,
+    "daten": 4.068053,
+    "datenbank": 4.068053,
+    "debugging": 4.068053,
+    "dreht": 4.068053,
+    "durch": 4.068053,
+    "ehrlich": 4.068053,
+    "eigene": 4.068053,
+    "einheit": 4.068053,
+    "erde": 3.151762,
+    "erkennen": 4.068053,
+    "ermoglicht": 3.662588,
+    "erzeugt": 4.068053,
+    "fasst": 4.068053,
+    "fehler": 3.662588,
+    "finden": 4.068053,
+    "folge": 4.068053,
+    "funktion": 4.068053,
+    "fur": 3.662588,
+    "gehirn": 4.068053,
+    "genannt": 4.068053,
+    "gestaltet": 4.068053,
+    "hallo": 4.068053,
+    "haufig": 4.068053,
+    "hilfe": 4.068053,
+    "html": 4.068053,
+    "informatik": 4.068053,
+    "informationen": 3.374906,
+    "intelligenz": 3.662588,
+    "interaktive": 4.068053,
+    "jahr": 4.068053,
+    "javascript": 4.068053,
+    "kannst": 3.662588,
+    "kommunikation": 4.068053,
+    "kunden": 4.068053,
+    "kunstliche": 3.662588,
+    "kunstlichen": 4.068053,
+    "lasse": 4.068053,
+    "lernen": 4.068053,
+    "lernt": 4.068053,
+    "licht": 4.068053,
+    "losung": 4.068053,
+    "maschinelles": 4.068053,
+    "mensch": 4.068053,
+    "miteinander": 4.068053,
+    "modell": 3.374906,
+    "modellgewichte": 4.068053,
+    "mond": 4.068053,
+    "muster": 3.662588,
+    "nahrstoffe": 4.068053,
+    "netzwerk": 3.662588,
+    "netzwerke": 4.068053,
+    "neuronale": 4.068053,
+    "neuronales": 3.662588,
+    "neuronen": 4.068053,
+    "organisiert": 4.068053,
+    "pflanzen": 4.068053,
+    "physikalische": 4.068053,
+    "planet": 4.068053,
+    "problems": 4.068053,
+    "programm": 3.662588,
+    "programmen": 4.068053,
+    "programmieren": 4.068053,
+    "programmiersprache": 3.662588,
+    "python": 3.662588,
+    "sauerstoff": 4.068053,
+    "schleife": 4.068053,
+    "schreiben": 4.068053,
+    "schwerkraft": 4.068053,
+    "server": 4.068053,
+    "softwarekomponenten": 4.068053,
+    "sollte": 4.068053,
+    "sonne": 3.662588,
+    "sonnensystems": 4.068053,
+    "speichert": 3.662588,
+    "sprache": 4.068053,
+    "sprachmodell": 3.662588,
+    "stern": 4.068053,
+    "struktur": 4.068053,
+    "teilgebiet": 4.068053,
+    "token": 4.068053,
+    "trainiert": 4.068053,
+    "training": 4.068053,
+    "trainingsdaten": 3.662588,
+    "transformer": 4.068053,
+    "um": 3.374906,
+    "umkreist": 4.068053,
+    "umlaufs": 4.068053,
+    "unseres": 4.068053,
+    "unsicherheit": 4.068053,
+    "variable": 3.662588,
+    "verarbeiten": 4.068053,
+    "verarbeitet": 3.151762,
+    "verbessert": 4.068053,
+    "verbundenen": 4.068053,
+    "verwendet": 3.662588,
+    "vielseitige": 4.068053,
+    "wasser": 3.662588,
+    "wasserstoff": 4.068053,
+    "webseiten": 4.068053,
+    "website": 3.662588,
+    "welche": 4.068053,
+    "wert": 4.068053,
+    "wiederholt": 4.068053,
+    "wiederverwendbare": 4.068053,
+    "zeit": 4.068053,
+    "zusammen": 4.068053,
+    "zusatzliche": 4.068053,
+    "zwischen": 4.068053
+  },
+  "documents": [
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Hallo LASSE.",
+      "answer": "Hallo! Ich bin LASSE von LASSE KI STUDIOS. Wie kann ich dir helfen?",
+      "weights": {
+        "hallo": 2.034026,
+        "lasse": 2.034026
+      },
+      "norm": 2.876547
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Wer bist du?",
+      "answer": "Ich bin LASSE, eine KI von LASSE KI STUDIOS.",
+      "weights": {
+        "bist": 4.068053
+      },
+      "norm": 4.068053
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Was kannst du?",
+      "answer": "Ich kann Fragen beantworten, Texte erklären, Ideen entwickeln und beim Programmieren helfen.",
+      "weights": {
+        "kannst": 3.662588
+      },
+      "norm": 3.662588
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Was ist künstliche Intelligenz?",
+      "answer": "Künstliche Intelligenz bezeichnet Computersysteme, die Aufgaben lösen, für die normalerweise menschliche Fähigkeiten benötigt werden.",
+      "weights": {
+        "kunstliche": 1.831294,
+        "intelligenz": 1.831294
+      },
+      "norm": 2.589841
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Was ist Python?",
+      "answer": "Python ist eine Programmiersprache, mit der man beispielsweise Anwendungen, Automatisierungen und KI-Systeme entwickeln kann.",
+      "weights": {
+        "python": 3.662588
+      },
+      "norm": 3.662588
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Was ist eine Variable?",
+      "answer": "Eine Variable ist ein benannter Speicherplatz für einen Wert.",
+      "weights": {
+        "variable": 3.662588
+      },
+      "norm": 3.662588
+    },
+    {
+      "type": "dialog",
+      "topic": "DIALOG",
+      "prompt": "Kannst du programmieren?",
+      "answer": "Ich kann Programmcode erklären, schreiben und bei der Fehlersuche helfen.",
+      "weights": {
+        "kannst": 1.831294,
+        "programmieren": 2.034026
+      },
+      "norm": 2.736951
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Die Erde ist ein Planet unseres Sonnensystems.",
+      "answer": "Die Erde ist ein Planet unseres Sonnensystems.",
+      "weights": {
+        "erde": 0.787941,
+        "planet": 1.017013,
+        "unseres": 1.017013,
+        "sonnensystems": 1.017013
+      },
+      "norm": 1.929714
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Die Sonne ist ein Stern.",
+      "answer": "Die Sonne ist ein Stern.",
+      "weights": {
+        "sonne": 1.831294,
+        "stern": 2.034026
+      },
+      "norm": 2.736951
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Der Mond umkreist die Erde.",
+      "answer": "Der Mond umkreist die Erde.",
+      "weights": {
+        "mond": 1.356018,
+        "umkreist": 1.356018,
+        "erde": 1.050587
+      },
+      "norm": 2.186619
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Wasser besteht aus Wasserstoff und Sauerstoff.",
+      "answer": "Wasser besteht aus Wasserstoff und Sauerstoff.",
+      "weights": {
+        "wasser": 0.915647,
+        "besteht": 0.915647,
+        "wasserstoff": 1.017013,
+        "sauerstoff": 1.017013
+      },
+      "norm": 1.935316
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Pflanzen benötigen Licht, Wasser und Nährstoffe.",
+      "answer": "Pflanzen benötigen Licht, Wasser und Nährstoffe.",
+      "weights": {
+        "pflanzen": 0.813611,
+        "benotigen": 0.813611,
+        "licht": 0.813611,
+        "wasser": 0.732518,
+        "nahrstoffe": 0.813611
+      },
+      "norm": 1.784498
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Der Mensch besitzt ein Gehirn, das Informationen verarbeitet.",
+      "answer": "Der Mensch besitzt ein Gehirn, das Informationen verarbeitet.",
+      "weights": {
+        "mensch": 0.813611,
+        "besitzt": 0.813611,
+        "gehirn": 0.813611,
+        "informationen": 0.674981,
+        "verarbeitet": 0.630352
+      },
+      "norm": 1.684883
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Schwerkraft ist eine physikalische Anziehungskraft.",
+      "answer": "Schwerkraft ist eine physikalische Anziehungskraft.",
+      "weights": {
+        "schwerkraft": 1.356018,
+        "physikalische": 1.356018,
+        "anziehungskraft": 1.356018
+      },
+      "norm": 2.348692
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Die Erde dreht sich um ihre eigene Achse.",
+      "answer": "Die Erde dreht sich um ihre eigene Achse.",
+      "weights": {
+        "erde": 0.630352,
+        "dreht": 0.813611,
+        "um": 0.674981,
+        "eigene": 0.813611,
+        "achse": 0.813611
+      },
+      "norm": 1.684883
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Ein Jahr ist die Zeit eines Umlaufs der Erde um die Sonne.",
+      "answer": "Ein Jahr ist die Zeit eines Umlaufs der Erde um die Sonne.",
+      "weights": {
+        "jahr": 0.678009,
+        "zeit": 0.678009,
+        "umlaufs": 0.678009,
+        "erde": 0.525294,
+        "um": 0.562484,
+        "sonne": 0.610431
+      },
+      "norm": 1.531025
+    },
+    {
+      "type": "fact",
+      "topic": "ALLGEMEINWISSEN",
+      "prompt": "Computer verarbeiten Informationen mit Hilfe von Programmen.",
+      "answer": "Computer verarbeiten Informationen mit Hilfe von Programmen.",
+      "weights": {
+        "computer": 0.813611,
+        "verarbeiten": 0.813611,
+        "informationen": 0.674981,
+        "hilfe": 0.813611,
+        "programmen": 0.813611
+      },
+      "norm": 1.761661
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Ein Algorithmus ist eine Folge von Anweisungen zur Lösung eines Problems.",
+      "answer": "Ein Algorithmus ist eine Folge von Anweisungen zur Lösung eines Problems.",
+      "weights": {
+        "algorithmus": 0.813611,
+        "folge": 0.813611,
+        "anweisungen": 0.674981,
+        "losung": 0.813611,
+        "problems": 0.813611
+      },
+      "norm": 1.761661
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine Programmiersprache ermöglicht es, Computerprogramme zu schreiben.",
+      "answer": "Eine Programmiersprache ermöglicht es, Computerprogramme zu schreiben.",
+      "weights": {
+        "programmiersprache": 0.915647,
+        "ermoglicht": 0.915647,
+        "computerprogramme": 1.017013,
+        "schreiben": 1.017013
+      },
+      "norm": 1.935316
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Python ist eine vielseitige Programmiersprache.",
+      "answer": "Python ist eine vielseitige Programmiersprache.",
+      "weights": {
+        "python": 1.220863,
+        "vielseitige": 1.356018,
+        "programmiersprache": 1.220863
+      },
+      "norm": 2.195404
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "JavaScript wird häufig für interaktive Webseiten verwendet.",
+      "answer": "JavaScript wird häufig für interaktive Webseiten verwendet.",
+      "weights": {
+        "javascript": 0.678009,
+        "haufig": 0.678009,
+        "fur": 0.610431,
+        "interaktive": 0.678009,
+        "webseiten": 0.678009,
+        "verwendet": 0.610431
+      },
+      "norm": 1.607494
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "HTML beschreibt die Struktur einer Website.",
+      "answer": "HTML beschreibt die Struktur einer Website.",
+      "weights": {
+        "html": 1.017013,
+        "beschreibt": 1.017013,
+        "struktur": 1.017013,
+        "website": 0.915647
+      },
+      "norm": 1.985285
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "CSS gestaltet das Aussehen einer Website.",
+      "answer": "CSS gestaltet das Aussehen einer Website.",
+      "weights": {
+        "css": 1.017013,
+        "gestaltet": 1.017013,
+        "aussehen": 1.017013,
+        "website": 0.915647
+      },
+      "norm": 1.985285
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine Variable speichert einen Wert.",
+      "answer": "Eine Variable speichert einen Wert.",
+      "weights": {
+        "variable": 1.220863,
+        "speichert": 1.220863,
+        "wert": 1.356018
+      },
+      "norm": 2.195404
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine Funktion fasst wiederverwendbare Anweisungen zusammen.",
+      "answer": "Eine Funktion fasst wiederverwendbare Anweisungen zusammen.",
+      "weights": {
+        "funktion": 0.813611,
+        "fasst": 0.813611,
+        "wiederverwendbare": 0.813611,
+        "anweisungen": 0.674981,
+        "zusammen": 0.813611
+      },
+      "norm": 1.761661
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine Schleife wiederholt Anweisungen.",
+      "answer": "Eine Schleife wiederholt Anweisungen.",
+      "weights": {
+        "schleife": 1.356018,
+        "wiederholt": 1.356018,
+        "anweisungen": 1.124969
+      },
+      "norm": 2.223314
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Ein Fehler im Programm wird auch Bug genannt.",
+      "answer": "Ein Fehler im Programm wird auch Bug genannt.",
+      "weights": {
+        "fehler": 0.915647,
+        "programm": 0.915647,
+        "bug": 1.017013,
+        "genannt": 1.017013
+      },
+      "norm": 1.935316
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Debugging bedeutet, Fehler in einem Programm zu finden und zu beheben.",
+      "answer": "Debugging bedeutet, Fehler in einem Programm zu finden und zu beheben.",
+      "weights": {
+        "debugging": 0.678009,
+        "bedeutet": 0.678009,
+        "fehler": 0.610431,
+        "programm": 0.610431,
+        "finden": 0.678009,
+        "beheben": 0.678009
+      },
+      "norm": 1.607494
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine Datenbank speichert und organisiert Informationen.",
+      "answer": "Eine Datenbank speichert und organisiert Informationen.",
+      "weights": {
+        "datenbank": 1.017013,
+        "speichert": 0.915647,
+        "organisiert": 1.017013,
+        "informationen": 0.843727
+      },
+      "norm": 1.902345
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Eine API ermöglicht die Kommunikation zwischen Softwarekomponenten.",
+      "answer": "Eine API ermöglicht die Kommunikation zwischen Softwarekomponenten.",
+      "weights": {
+        "api": 0.813611,
+        "ermoglicht": 0.732518,
+        "kommunikation": 0.813611,
+        "zwischen": 0.813611,
+        "softwarekomponenten": 0.813611
+      },
+      "norm": 1.784498
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Ein Server verarbeitet Anfragen von Kunden.",
+      "answer": "Ein Server verarbeitet Anfragen von Kunden.",
+      "weights": {
+        "server": 1.017013,
+        "verarbeitet": 0.787941,
+        "anfragen": 1.017013,
+        "kunden": 1.017013
+      },
+      "norm": 1.929714
+    },
+    {
+      "type": "fact",
+      "topic": "INFORMATIK",
+      "prompt": "Ein neuronales Netzwerk besteht aus miteinander verbundenen künstlichen Neuronen.",
+      "answer": "Ein neuronales Netzwerk besteht aus miteinander verbundenen künstlichen Neuronen.",
+      "weights": {
+        "neuronales": 0.523227,
+        "netzwerk": 0.523227,
+        "besteht": 0.523227,
+        "miteinander": 0.58115,
+        "verbundenen": 0.58115,
+        "kunstlichen": 0.58115,
+        "neuronen": 0.58115
+      },
+      "norm": 1.473852
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Künstliche Intelligenz ist ein Teilgebiet der Informatik.",
+      "answer": "Künstliche Intelligenz ist ein Teilgebiet der Informatik.",
+      "weights": {
+        "kunstliche": 0.915647,
+        "intelligenz": 0.915647,
+        "teilgebiet": 1.017013,
+        "informatik": 1.017013
+      },
+      "norm": 1.935316
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Maschinelles Lernen verwendet Daten, um Muster zu erkennen.",
+      "answer": "Maschinelles Lernen verwendet Daten, um Muster zu erkennen.",
+      "weights": {
+        "maschinelles": 0.58115,
+        "lernen": 0.58115,
+        "verwendet": 0.523227,
+        "daten": 0.58115,
+        "um": 0.482129,
+        "muster": 0.523227,
+        "erkennen": 0.58115
+      },
+      "norm": 1.459768
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein neuronales Netzwerk kann anhand von Beispielen trainiert werden.",
+      "answer": "Ein neuronales Netzwerk kann anhand von Beispielen trainiert werden.",
+      "weights": {
+        "neuronales": 0.732518,
+        "netzwerk": 0.732518,
+        "anhand": 0.813611,
+        "beispielen": 0.813611,
+        "trainiert": 0.813611
+      },
+      "norm": 1.749015
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein Sprachmodell verarbeitet und erzeugt Sprache.",
+      "answer": "Ein Sprachmodell verarbeitet und erzeugt Sprache.",
+      "weights": {
+        "sprachmodell": 0.915647,
+        "verarbeitet": 0.787941,
+        "erzeugt": 1.017013,
+        "sprache": 1.017013
+      },
+      "norm": 1.878268
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Beim Training werden die Modellgewichte angepasst.",
+      "answer": "Beim Training werden die Modellgewichte angepasst.",
+      "weights": {
+        "beim": 1.017013,
+        "training": 1.017013,
+        "modellgewichte": 1.017013,
+        "angepasst": 1.017013
+      },
+      "norm": 2.034026
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Trainingsdaten beeinflussen, welche Muster ein Modell lernt.",
+      "answer": "Trainingsdaten beeinflussen, welche Muster ein Modell lernt.",
+      "weights": {
+        "trainingsdaten": 0.610431,
+        "beeinflussen": 0.678009,
+        "welche": 0.678009,
+        "muster": 0.610431,
+        "modell": 0.562484,
+        "lernt": 0.678009
+      },
+      "norm": 1.562283
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein Transformer ist eine Architektur für neuronale Netzwerke.",
+      "answer": "Ein Transformer ist eine Architektur für neuronale Netzwerke.",
+      "weights": {
+        "transformer": 0.813611,
+        "architektur": 0.813611,
+        "fur": 0.732518,
+        "neuronale": 0.813611,
+        "netzwerke": 0.813611
+      },
+      "norm": 1.784498
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein Token ist eine Einheit, die ein Sprachmodell verarbeitet.",
+      "answer": "Ein Token ist eine Einheit, die ein Sprachmodell verarbeitet.",
+      "weights": {
+        "token": 1.017013,
+        "einheit": 1.017013,
+        "sprachmodell": 0.915647,
+        "verarbeitet": 0.787941
+      },
+      "norm": 1.878268
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein Modell kann durch zusätzliche Trainingsdaten verbessert werden.",
+      "answer": "Ein Modell kann durch zusätzliche Trainingsdaten verbessert werden.",
+      "weights": {
+        "modell": 0.674981,
+        "durch": 0.813611,
+        "zusatzliche": 0.813611,
+        "trainingsdaten": 0.732518,
+        "verbessert": 0.813611
+      },
+      "norm": 1.725709
+    },
+    {
+      "type": "fact",
+      "topic": "KÜNSTLICHE INTELLIGENZ",
+      "prompt": "Ein Modell sollte die Unsicherheit ehrlich ausdrücken.",
+      "answer": "Ein Modell sollte die Unsicherheit ehrlich ausdrücken.",
+      "weights": {
+        "modell": 0.674981,
+        "sollte": 0.813611,
+        "unsicherheit": 0.813611,
+        "ehrlich": 0.813611,
+        "ausdrucken": 0.813611
+      },
+      "norm": 1.761661
+    }
+  ]
+}

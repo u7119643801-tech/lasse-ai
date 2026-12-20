@@ -1,0 +1,19 @@
+LASSE KI STUDIOS – Hinweise für Google AI Studio
+
+WICHTIG:
+Diese ZIP-Datei ist ein Quellcode-Projekt. Sie ist kein einzelner Code-Text, den man in ein Code-Feld einfügt.
+
+Wenn Google AI Studio in deinem Projekt eine Funktion wie „Import project“, „Upload files“ oder „Import from ZIP“ anbietet, kannst du diese ZIP dort auswählen.
+Wenn keine ZIP-Importfunktion angeboten wird, darfst du die ZIP nicht in eine einzelne Code-Datei einfügen. Dann muss das Projekt über die Datei-/Projektverwaltung importiert oder die benötigten Dateien einzeln übertragen werden.
+
+LASSE ist ohne Gemini- und Ollama-Laufzeit-Anbindung vorbereitet. Das Projekt verwendet für den Chat einen lokalen llama.cpp-kompatiblen Endpunkt und für lokale Bildgenerierung ComfyUI. Diese beiden Dienste laufen nicht innerhalb der Google-AI-Studio-Weboberfläche und benötigen einen separat erreichbaren Rechner/Server.
+
+Plattform:
+- Windows: START_LASSE_WINDOWS.bat
+- macOS: START_LASSE_MAC.command
+- Linux: START_LASSE.sh
+
+Voraussetzungen, Modell-Downloads und Grenzen stehen in README.md.
+
+Build-Status:
+Der Build ist in dieser Umgebung nicht bestätigt. npm install hat das Zeitlimit überschritten; deshalb wird hier kein erfolgreicher Build behauptet.
